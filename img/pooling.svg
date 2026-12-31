@@ -125,12 +125,12 @@
 <text x="1140.0" y="434.0" font-size="12.5" font-weight="400" fill="#5d6b82" text-anchor="start" >each with its terms of use</text>
 <path d="M1126,505.0v56" stroke="#002856" stroke-width="2"/>
 <text x="1140.0" y="523.0" font-size="16" font-weight="700" fill="#002856" text-anchor="start" >Open a dashboard</text>
-<text x="1140.0" y="542.0" font-size="12.5" font-weight="400" fill="#5d6b82" text-anchor="start" >7 dashboards that feed one another,</text>
+<text x="1140.0" y="542.0" font-size="12.5" font-weight="400" fill="#5d6b82" text-anchor="start" >9 dashboards that feed one another,</text>
 <text x="1140.0" y="558.0" font-size="12.5" font-weight="400" fill="#5d6b82" text-anchor="start" >4 open to all</text>
 <rect x="30" y="730.0" width="838" height="58" rx="3" fill="#fff4d6" stroke="#5b4300" stroke-width="1" stroke-dasharray="5 4"/>
 <g transform="translate(46,747.0)" fill="#5b4300"><rect x="0" y="8" width="16" height="12"/><path d="M3.5 8V5a4.5 4.5 0 0 1 9 0v3" fill="none" stroke="#5b4300" stroke-width="2.4"/></g>
 <text x="74.0" y="753.0" font-size="14.5" font-weight="700" fill="#5b4300" text-anchor="start" >St. Jude Global Alliance data, owned by each hospital</text>
-<text x="74.0" y="772.0" font-size="13" font-weight="400" fill="#5b4300" text-anchor="start" >PrOFILE facility surveys, SJCARES Registry, Hospital counts of children diagnosed</text>
+<text x="74.0" y="772.0" font-size="13" font-weight="400" fill="#5b4300" text-anchor="start" >PrOFILE facility surveys, SJCARES Cancer Registry, SJCARES Fever Registry, Hospital counts of children diagnosed</text>
 <path d="M868,758.0H1236V575.0" fill="none" stroke="#5b4300" stroke-width="1.6" stroke-dasharray="2 5"/>
 <text x="886.0" y="778.0" font-size="12.5" font-weight="400" fill="#5b4300" text-anchor="start" >Named beside the dashboards that use them.</text>
 <text x="886.0" y="795.0" font-size="12.5" font-weight="700" fill="#5b4300" text-anchor="start" >Never drawn into a chart.</text>

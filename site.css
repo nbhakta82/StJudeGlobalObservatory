@@ -445,7 +445,7 @@ details.uses li { padding: 3px 0; }
 #ecofollow:disabled { opacity: 0.55; cursor: default; }
 .ecowrap { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; border-top: 1px solid var(--navy); border-bottom: 1px solid var(--border); scroll-margin-top: 84px; }
 .eco { border: 0; padding: 10px 0; }
-.eco svg.wide { max-width: 980px; margin: 0 auto; }
+.eco svg.wide { max-width: 1040px; margin: 0 auto; }
 .eco .disc { fill: var(--paper); stroke: var(--paper-line); stroke-width: 1; }
 .eco .link path.line { stroke-width: 1.8; stroke-opacity: 0.8; }
 .eco .link.planned path.line { stroke-width: 2; stroke-opacity: 1; }
@@ -573,7 +573,7 @@ body[data-page="studies"] .pagehead .lead { margin-top: 10px; }
 
 /* the Dashboards page after the full review by Sonnet and Sol (29 December 2026, late evening) */
 /* the whole figure in sight when a laptop's window opens: its width follows the window's height, and it keeps the page's left edge */
-.eco svg.wide { width: min(100%, 980px, max(700px, calc((100vh - 252px) * 1.53125))); margin: 0; }
+.eco svg.wide { width: min(100%, 1040px, max(700px, calc((100vh - 252px) * 1.625))); margin: 0; }
 body[data-page="studies"] .pagehead { padding-top: clamp(14px, 1.8vw, 24px); padding-bottom: 8px; }
 body[data-page="studies"] .pagehead .lead { margin-top: 6px; font-size: clamp(16px, 1.3vw, 18px); max-width: none; }
 .ecoframe { gap: 8px 24px; }
@@ -620,7 +620,7 @@ body[data-page="studies"] .pagehead .lead { margin-top: 6px; font-size: clamp(16
 .looplist li:hover { border-color: var(--navy); }
 .looplist li.now { border-color: var(--red); background: var(--bg-tint); }
 @media (min-width: 1180px) {
-  .ecowrap { grid-template-columns: min(calc(100% - 330px), 980px, max(700px, calc((100vh - 252px) * 1.53125))) minmax(304px, 1fr); }
+  .ecowrap { grid-template-columns: min(calc(100% - 330px), 1040px, max(700px, calc((100vh - 252px) * 1.625))) minmax(304px, 1fr); }
   .eco svg.wide { width: 100%; }
 }
 .eco .link.minor.on path.line { stroke-opacity: 1; stroke-width: 2.6; }
