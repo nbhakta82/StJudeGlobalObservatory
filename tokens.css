@@ -1,0 +1,49 @@
+/* St. Jude Global Observatory: colours, type and measures.
+   The house palette (SHEENA design/tokens.css) with a few additions for this site, each with what it is for.
+   A new colour is added here with its role, never written once into a page. */
+:root {
+  --navy: #002856;        /* ink: titles, the main series, the wheel */
+  --navy-deep: #022366;
+  --blue: #1f6dc9;        /* links and controls */
+  --blue-hover: #124da1;
+  --blue-light: #399ffe;
+  --red: #D11947;         /* the thing selected or under discussion */
+  --red-dark: #c10f3a;
+  --red-tint: #f9e3e9;
+  --amber: #e0a100;       /* gaps and cautions */
+  --amber-tint: #fff4d6;
+  --green: #12a244;
+  --green-dark: #0d6b33;  /* open to all */
+  --green-tint: #e3f5ea;
+  --teal: #145a6e;
+  --teal-tint: #e2f1f5;
+  --purple: #712d91;
+  --purple-tint: #efe6f5;
+  --orange: #a24a00;      /* the answer "No" on a map of answers */
+  --orange-tint: #ffe3cc;
+  --line: #8a97ab;
+  --text: #1b2a41;
+  --text-strong: #0f1b2e;
+  --text-muted: #5d6b82;
+  --border: #c9d1de;
+  --border-soft: #dfe5ee;
+  --bg: #f4f6fa;
+  --bg-soft: #e8edf4;
+  --bg-tint: #e7f2ff;
+  --white: #fff;
+  --warn-bg: #ffe7a0;
+  --warn-text: #5b4300;
+  /* additions for this site */
+  --paper: #f6f4ef;       /* the warm ground of alternate bands, so the page reads as print and not as a template */
+  --paper-line: #e2ded3;  /* rules on paper */
+  --seq-1: #dbe9f9;       /* map classes, lightest to darkest: lowest fifth ... */
+  --seq-2: #a9cdf5;
+  --seq-3: #5f9fe0;
+  --seq-4: #1f6dc9;
+  --seq-5: #002856;       /* ... highest fifth */
+  --none: #ecebe6;        /* a country with no figure */
+  --font: 'Open Sans', system-ui, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  --radius: 4px;
+  --pad: clamp(18px, 4vw, 56px);
+  --max: 1280px;
+}
