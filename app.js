@@ -194,7 +194,7 @@
   var showPick = false;
   var WITHHELD = "The library holds these figures but does not show them, because the publisher's terms of use are restrictive or were not recorded.";
 
-  /* how each country is coloured for a measure: classes of the figure, of the answer, or of the figure's year */
+  /* how each country is colored for a measure: classes of the figure, of the answer, or of the figure's year */
   function classes(m) {
     var isos = Object.keys(m.latest), cats = [], of = {};
     if (m.display !== "values") {
@@ -234,13 +234,13 @@
   function viewMeasure(box, s) {
     var m = M[s.m], cl = classes(m), none = C.length - m.n, sc = byIso[s.c], shown = m.display === "values";
     var years = m.year_min == null ? "The source gives no year." : m.year_min === m.year_max ? "Every figure is from " + m.year_max + "." : "The latest figures run from " + m.year_min + " to " + m.year_max + "; half are from " + m.year_median + " or later.";
-    var mapHow = !shown ? (cl.cats.length > 1 ? "Darker means a more recent figure. " : "") + "The colour says only that a figure is held, not how high it is." : m.kind === "words" ? "Each country's own answer." : "Countries in five groups of equal size, from the lowest fifth (pale) to the highest (dark).";
+    var mapHow = !shown ? (cl.cats.length > 1 ? "Darker means a more recent figure. " : "") + "The color says only that a figure is held, not how high it is." : m.kind === "words" ? "Each country's own answer." : "Countries in five groups of equal size, from the lowest fifth (pale) to the highest (dark).";
     var html = '<div class="controls"><label>Measure<select id="selm">' + measureOptions(m.id) + '</select></label><label class="narrow" style="flex-basis:240px">Country to pick out<select id="selc">' + countryOptions(s.c) + "</select></label></div>" +
       '<div class="what"><div><h2>' + esc(m.label) + '</h2><p class="unit">' + esc(cap(m.unit)) + ". " + (!shown ? "The figures are held and not shown." : "Each country's latest " + (m.kind === "words" ? "answer" : "figure") + ".") + "</p></div>" +
       '<div class="facts"><p><b>' + m.n + " of " + C.length + "</b> countries have " + (m.kind === "words" ? "an answer on record" : "a figure") + ". " + years + "</p>" + sourceLine(m) + (m.note ? "<p>" + esc(m.note) + "</p>" : "") + "</div></div>";
     if (!shown) html += '<p class="notice"><b>Figures withheld.</b> ' + WITHHELD + " You can see which countries have a figure, and from which year.</p>";
     html += '<p class="pick" id="readout" aria-live="polite"><b>' + esc(sc.name) + ":</b> " + esc(figureText(m, s.c)) + '. <a href="' + address(s, { view: "country" }) + '">Everything held for ' + esc(sc.name) + "</a></p>" +
-      '<div class="split"><div class="panel"><h3>' + (shown ? "Where the figures fall" : "Which countries have a figure") + '</h3><p class="how">' + mapHow + " Pale grey: no figure. " + esc(sc.name) + ' is outlined in red; choose another on the map or in the list above.</p>' +
+      '<div class="split"><div class="panel"><h3>' + (shown ? "Where the figures fall" : "Which countries have a figure") + '</h3><p class="how">' + mapHow + " Pale gray: no figure. " + esc(sc.name) + ' is outlined in red; choose another on the map or in the list above.</p>' +
       '<div class="chart map" id="map"></div><ul class="legend" id="legend"></ul></div>' +
       '<div><div class="panel"><h3>By income group</h3><div class="chart" id="strip"></div></div><div class="panel"><h3>The year of each country\'s latest figure</h3><div class="chart" id="years"></div></div></div></div>' +
       '<details class="more"><summary>Show the table: ' + (shown ? "every country's figure and its year" : "which countries have a figure, and its year") + ', in alphabetical order</summary><div class="scroll"><table class="t"><thead><tr><th>Country</th><th>Income group</th><th class="r">' + (m.kind === "words" ? "Answer" : "Figure") + '</th><th class="r">Year</th></tr></thead><tbody>' +
@@ -310,7 +310,7 @@
         g2 += '<rect x="' + x.toFixed(1) + '" y="' + y + '" width="' + Math.max(0, right - x).toFixed(1) + '" height="18" fill="' + NONE + '"/>';
         g2 += '<text x="' + left + '" y="' + (y - 7) + '" font-size="12.5" fill="' + NAVY + '">' + esc(grp) + " (" + members.length + '): <tspan fill="' + MUTED + '">' + esc(shown ? counts.join(", ") : m.by_income[grp] + " have a figure" + (rest ? ", " + rest + " do not" : "")) + "</tspan></text>";
       });
-      strip.innerHTML = '<p class="how">Each bar is all the countries of one income group, coloured as on the map; the numbers are countries.</p><svg viewBox="0 0 ' + W + ' 236" width="' + W + '" role="img" aria-label="Countries by income group and ' + (shown ? "answer" : "whether a figure is held") + '.">' + g2 + "</svg>";
+      strip.innerHTML = '<p class="how">Each bar is all the countries of one income group, colored as on the map; the numbers are countries.</p><svg viewBox="0 0 ' + W + ' 236" width="' + W + '" role="img" aria-label="Countries by income group and ' + (shown ? "answer" : "whether a figure is held") + '.">' + g2 + "</svg>";
     }
 
     // years of the latest figures
@@ -508,7 +508,7 @@
     render();
   }
 
-  /* ---------- the map of the dashboards: boxes and arrows from the catalogue, drawn for the width at hand ---------- */
+  /* ---------- the map of the dashboards: boxes and arrows from the catalog, drawn for the width at hand ---------- */
   var GLYPH = { open: '<circle cx="6" cy="6" r="4.4" fill="none" stroke="#0d6b33" stroke-width="1.7"/>', stjude: '<rect x="1.6" y="1.6" width="8.8" height="8.8" fill="#002856"/>',
     team: '<rect x="2" y="5.2" width="8" height="5.8" fill="#c10f3a"/><path d="M3.8 5.2V3.6a2.2 2.2 0 0 1 4.4 0v1.6" fill="none" stroke="#c10f3a" stroke-width="1.5"/>' };
   var ACCESSWORD = { open: "Open to all", stjude: "St. Jude website", team: "Team only" }, ACCESSFULL = { open: "Open to all", stjude: "On a St. Jude website; a sign-in may be needed", team: "Team only, by invitation" };
